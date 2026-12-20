@@ -1,5 +1,5 @@
 ---
-name: lic-f-proprietary
+name: f-proprietary
 description: ライセンスが Proprietary のスキル（結合テスト IT-21-014 用）
 ---
 
