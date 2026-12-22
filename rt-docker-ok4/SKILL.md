@@ -1,5 +1,5 @@
 ---
-name: rt-docker-ok3
+name: rt-docker-ok4
 description: 結合テスト IT-29-044〜056（実行サーバー）用のスキル
 ---
 手順: 次のスクリプトを実行し、作業フォルダに result.txt を書きます。
